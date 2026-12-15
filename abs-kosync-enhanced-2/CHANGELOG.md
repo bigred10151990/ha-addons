@@ -1,4 +1,7 @@
 <!-- https://developers.home-assistant.io/docs/add-ons/presentation#keeping-a-changelog -->
+## 1.13.0
+- Update to Version 7.16.1
+
 ## 1.12.0
 - Update to Version 7.13.0
 
