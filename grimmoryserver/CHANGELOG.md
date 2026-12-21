@@ -1,4 +1,7 @@
 <!-- https://developers.home-assistant.io/docs/add-ons/presentation#keeping-a-changelog -->
+## 3.6.0
+Update Grimmory to version 3.7.0
+
 ## 3.5.0
 Update Grimmory to version 3.6.0
 
