@@ -1,4 +1,7 @@
 <!-- https://developers.home-assistant.io/docs/add-ons/presentation#keeping-a-changelog -->
+## 2.0.1
+- Update to AudioBookShelf Version 3.0.1
+
 ## 2.0.0
 - Update to AudioBookShelf Version 3.0.0
 
